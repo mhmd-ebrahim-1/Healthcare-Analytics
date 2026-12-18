@@ -40,6 +40,21 @@ jupyter notebook python_scripts/Healthcare_Data_Analysis.ipynb
 5. Build the interactive Power BI dashboard
 6. Use SQL for database-oriented analysis
 
+## Analysis Areas
+- Patient, doctor, and appointment volumes over time
+- Attendance and no-show patterns by specialty and period
+- Revenue and expense tracking with category breakdowns
+- Operational KPIs for medical-center management
+
+## Repository Guide
+| Folder | Contents |
+| --- | --- |
+| `data_raw/` | Source Excel/CSV extracts |
+| `data_processed/` | Cleaned datasets ready for reporting |
+| `python_scripts/` | Python EDA and preparation notebooks/scripts |
+| `sql_scripts/` | SQL analysis queries |
+| `powerbi_dashboard/` | Power BI report files |
+
 ## Dashboard Coverage
 The Power BI dashboard includes:
 - Total patients, doctors, and appointments
@@ -50,4 +65,4 @@ The Power BI dashboard includes:
 - Expense breakdown by category
 
 ## License
-MIT License
+MIT — see [LICENSE](LICENSE).
